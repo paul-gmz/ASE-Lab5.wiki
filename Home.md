@@ -8,11 +8,15 @@ We have a static HTML page index.html. We have uploaded the html page in the S3 
 
 ## Design/Implementation
 * At first, I have created a html page "index.html" with few tags.
+![](https://github.com/paul-gmz/ASE-Lab5/blob/master/Documentation/1.PNG)
 * I have created a S3 bucket on AWS.
+![](https://github.com/paul-gmz/ASE-Lab5/blob/master/Documentation/2.PNG)
 * I uploaded my index.html page into the bucket.
+![](https://github.com/paul-gmz/ASE-Lab5/blob/master/Documentation/3.PNG)
 * I updated the bucket policy to make it public
-* I then turned the bucket into a static web hosting server. 
+![](https://github.com/paul-gmz/ASE-Lab5/blob/master/Documentation/4.PNG)
+* I then turned the bucket into a static web hosting server.
 The static website can be accessible here http://aselab5.s3-website.us-east-2.amazonaws.com
+![](https://github.com/paul-gmz/ASE-Lab5/blob/master/Documentation/5.PNG)
 
-Issues and Limitations
-Conclusion
+## Conclusion
