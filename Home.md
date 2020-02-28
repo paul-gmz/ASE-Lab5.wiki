@@ -20,3 +20,4 @@ The static website can be accessible here http://aselab5.s3-website.us-east-2.am
 ![](https://github.com/paul-gmz/ASE-Lab5/blob/master/Documentation/5.PNG)
 
 ## Conclusion
+Hosting on AWS s3 bucket is really easy.
